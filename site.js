@@ -3,6 +3,35 @@
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
+  // The marked exam question: buttons to change question, and to switch between a common answer and full marks.
+  // Without this script, every question and both answers are simply shown one after the other.
+  (function () {
+    var box = document.getElementById('marks');
+    if (!box) return;
+    function press(group, button) {
+      group.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === button)); });
+    }
+    var sheets = box.querySelectorAll('[data-sheet]'), pick = box.querySelector('.marked-pick');
+    function show(name) { sheets.forEach(function (s) { s.hidden = s.dataset.sheet !== name; }); }
+    box.classList.add('is-ready');
+    pick.hidden = false;
+    show(sheets[0].dataset.sheet);
+    pick.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (b) { press(pick, b); show(b.dataset.q); }
+    });
+    sheets.forEach(function (sheet) {
+      var choose = sheet.querySelector('.sheet-pick'), answers = sheet.querySelectorAll('[data-answer]');
+      function answer(n) { answers.forEach(function (a) { a.hidden = a.dataset.answer !== n; }); }
+      choose.hidden = false;
+      answer('0');
+      choose.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (b) { press(choose, b); answer(b.dataset.a); }
+      });
+    });
+  })();
+
   // Feedback carousel: moves on every 5 seconds, and pauses while someone is reading or using it.
   (function () {
     var section = document.getElementById('reviews');

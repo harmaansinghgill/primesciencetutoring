@@ -310,6 +310,129 @@
     </div>
   </section>
 
+  <!-- The big facts -->
+  <section class="proof" aria-label="Good to know">
+    <ul class="wrap">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7.5 2.8v5.4c0 4.6-3.1 8-7.5 9.8-4.400-1.800-7.500-5.200-7.500-9.800V5.800z"/><path d="M8.700 12.100l2.300 2.300 4.300-4.600"/></svg><div><strong>DBS checked</strong><span>Jeet has an enhanced check</span></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z"/></svg><div><strong>9, 9, 9 and A*</strong><span>Jeet’s GCSEs and A-level</span></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M15 8.600a2.700 2.700 0 0 0-5.200 1c0 2.400.6 4.200-1 6.400H15M8.600 12.300h4.600"/></svg><div><strong>Pay per lesson</strong><span>No long-term contract</span></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4.500" width="18" height="12" rx="2"/><path d="M8.500 20h7M7 8.700h6M7 12h9"/></svg><div><strong>Your own login</strong><span><a href="/student-area">Lessons, homework and marks</a></span></div></li>
+    </ul>
+  </section>
+
+  <!-- A marked exam question. We wrote every question, answer and mark here, in the style of a real mark scheme: never paste in a past paper.
+       In each question, the first list is a common answer and the second gets full marks. site.js adds the buttons to switch between them. -->
+  <section class="section marked" id="marks" aria-labelledby="marks-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Exam technique</p>
+        <h2 id="marks-title">What the examiner is looking for</h2>
+        <p>You can know the science and still lose the marks. Here’s one question, answered twice. Look down the right-hand side to see which lines score.</p>
+      </div>
+      <div class="pick marked-pick" role="group" aria-label="Choose a question" hidden>
+        <button type="button" data-q="biology" aria-pressed="true">Biology</button>
+        <button type="button" data-q="chemistry" aria-pressed="false">Chemistry</button>
+        <button type="button" data-q="physics" aria-pressed="false">Physics</button>
+      </div>
+      <article class="sheet window subject-biology" data-sheet="biology" aria-label="GCSE Biology question, marked">
+        <div class="window-bar">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3 class="window-title">GCSE Biology</h3>
+        </div>
+        <div class="sheet-q"><p>A piece of potato is left in a concentrated sugar solution for one hour. Its mass goes down. Explain why.</p><p class="sheet-of">(3 marks)</p></div>
+        <div class="pick sheet-pick" role="group" aria-label="Choose an answer" hidden>
+          <button type="button" data-a="0" aria-pressed="true">A common answer <b>1/3</b></button>
+          <button type="button" data-a="1" aria-pressed="false">Full marks <b>3/3</b></button>
+        </div>
+        <div class="answer" data-answer="0">
+          <h4 class="answer-name">A common answer</h4>
+          <ol class="lines">
+            <li><p class="hand">Water left the potato cells by osmosis</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Process named.</b> It says what moved, and uses the right word for how.</p></li>
+            <li class="is-lost"><p class="hand">from a high to a low concentration</p><p class="mks"><span class="mk mk-lost">0<span class="visually-hidden"> marks</span></span></p><p class="why"><b>Concentration of what?</b> Water, or sugar? The examiner can’t guess, so say which solution is more concentrated.</p></li>
+            <li class="is-lost"><p class="hand">through the cell wall.</p><p class="mks"><span class="mk mk-lost">0<span class="visually-hidden"> marks</span></span></p><p class="why"><b>Wrong barrier.</b> The cell wall lets water and sugar through. The key words are “partially permeable membrane”.</p></li>
+          </ol>
+          <div class="sheet-foot"><p class="hand">You understand osmosis. Now learn the exact words for it.</p><p class="score"><span class="visually-hidden">Score: </span>1/3</p></div>
+        </div>
+        <div class="answer" data-answer="1">
+          <h4 class="answer-name">Full marks</h4>
+          <ol class="lines">
+            <li><p class="hand">Water left the potato cells by osmosis</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Process named.</b> It says what moved, and uses the right word for how.</p></li>
+            <li><p class="hand">because the solution outside was more concentrated than inside the cells</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>A clear comparison.</b> There’s only one way to read it.</p></li>
+            <li><p class="hand">so it moved out through the partially permeable membrane.</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Key words.</b> The exact phrase the mark scheme is looking for.</p></li>
+          </ol>
+          <div class="sheet-foot"><p class="hand">Same idea. Two more marks for exact words.</p><p class="score score-full"><span class="visually-hidden">Score: </span>3/3</p></div>
+        </div>
+      </article>
+      <article class="sheet window subject-chemistry" data-sheet="chemistry" aria-label="GCSE Chemistry question, marked">
+        <div class="window-bar">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3 class="window-title">GCSE Chemistry</h3>
+        </div>
+        <div class="sheet-q"><p>Explain why increasing the temperature increases the rate of a chemical reaction.</p><p class="sheet-of">(3 marks)</p></div>
+        <div class="pick sheet-pick" role="group" aria-label="Choose an answer" hidden>
+          <button type="button" data-a="0" aria-pressed="true">A common answer <b>1/3</b></button>
+          <button type="button" data-a="1" aria-pressed="false">Full marks <b>3/3</b></button>
+        </div>
+        <div class="answer" data-answer="0">
+          <h4 class="answer-name">A common answer</h4>
+          <ol class="lines">
+            <li><p class="hand">The particles have more energy and move faster</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Good start.</b> It says what the higher temperature does to the particles.</p></li>
+            <li class="is-lost"><p class="hand">so there are more collisions</p><p class="mks"><span class="mk mk-lost">0<span class="visually-hidden"> marks</span></span></p><p class="why"><b>One word short.</b> Rate is about time, so it has to be more <i>frequent</i> collisions.</p></li>
+            <li class="is-lost"><p class="hand">so the reaction is faster.</p><p class="mks"><span class="mk mk-lost">0<span class="visually-hidden"> marks</span></span></p><p class="why"><b>Repeats the question.</b> The missing idea is activation energy.</p></li>
+          </ol>
+          <div class="sheet-foot"><p class="hand">Three marks, so make three points. Don’t repeat the question.</p><p class="score"><span class="visually-hidden">Score: </span>1/3</p></div>
+        </div>
+        <div class="answer" data-answer="1">
+          <h4 class="answer-name">Full marks</h4>
+          <ol class="lines">
+            <li><p class="hand">The particles have more energy and move faster</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Good start.</b> It says what the higher temperature does to the particles.</p></li>
+            <li><p class="hand">so they collide more frequently</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Key word.</b> “Frequently” links the collisions to time, which is what rate means.</p></li>
+            <li><p class="hand">and more of the collisions have at least the activation energy.</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>The second reason.</b> Three marks means three separate points.</p></li>
+          </ol>
+          <div class="sheet-foot"><p class="hand">Same idea. Two more marks for being precise.</p><p class="score score-full"><span class="visually-hidden">Score: </span>3/3</p></div>
+        </div>
+      </article>
+      <article class="sheet window subject-physics" data-sheet="physics" aria-label="GCSE Physics question, marked">
+        <div class="window-bar">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3 class="window-title">GCSE Physics</h3>
+        </div>
+        <div class="sheet-q"><p>A kettle transfers 264&nbsp;kJ of energy in 2&nbsp;minutes. The potential difference is 230&nbsp;V. Calculate the current in the kettle. Give your answer to 2&nbsp;significant figures.</p><p class="sheet-of">(5 marks)</p></div>
+        <div class="pick sheet-pick" role="group" aria-label="Choose an answer" hidden>
+          <button type="button" data-a="0" aria-pressed="true">A common answer <b>3/5</b></button>
+          <button type="button" data-a="1" aria-pressed="false">Full marks <b>5/5</b></button>
+        </div>
+        <div class="answer" data-answer="0">
+          <h4 class="answer-name">A common answer</h4>
+          <ol class="lines">
+            <li><p class="hand">E = 264 kJ = 264 000 J</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Unit changed.</b> The equation needs joules, not kilojoules.</p></li>
+            <li class="is-lost"><p class="hand">t = 2</p><p class="mks"><span class="mk mk-lost">0<span class="visually-hidden"> marks</span></span></p><p class="why"><b>Still in minutes.</b> The equation needs seconds.</p></li>
+            <li><p class="hand">P = 264 000 ÷ 2 = 132 000 W</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Method.</b> The right equation, used properly. The time slip only costs one mark.</p></li>
+            <li><p class="hand">I = 132 000 ÷ 230 = 573.9 A</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Method.</b> P = VI, rearranged correctly. Clear working keeps this mark.</p></li>
+            <li class="is-lost"><p class="hand">Current = 573.9 A</p><p class="mks"><span class="mk mk-lost">0<span class="visually-hidden"> marks</span></span></p><p class="why"><b>Not rounded.</b> The question asked for 2 significant figures.</p></li>
+          </ol>
+          <div class="sheet-foot"><p class="hand">Good equations. Underline the units and the rounding first.</p><p class="score"><span class="visually-hidden">Score: </span>3/5</p></div>
+        </div>
+        <div class="answer" data-answer="1">
+          <h4 class="answer-name">Full marks</h4>
+          <ol class="lines">
+            <li><p class="hand">E = 264 kJ = 264 000 J</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Unit changed.</b> The equation needs joules, not kilojoules.</p></li>
+            <li><p class="hand">t = 2 × 60 = 120 s</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Unit changed.</b> Minutes to seconds, before anything else.</p></li>
+            <li><p class="hand">P = 264 000 ÷ 120 = 2200 W</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Method.</b> Power is energy divided by time.</p></li>
+            <li><p class="hand">I = 2200 ÷ 230 = 9.565 A</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Method.</b> P = VI, rearranged to find the current.</p></li>
+            <li><p class="hand">Current = 9.6 A</p><p class="mks"><span class="mk">1<span class="visually-hidden"> mark</span></span></p><p class="why"><b>Answer.</b> 2 significant figures, as asked, with the unit.</p></li>
+          </ol>
+          <div class="sheet-foot"><p class="hand">Same equations. Two more marks for units and rounding.</p><p class="score score-full"><span class="visually-hidden">Score: </span>5/5</p></div>
+        </div>
+      </article>
+      <p class="marked-key">Each <b>1</b> is a mark earned and each <b>0</b> is a mark lost, line by line, the way GCSE science is marked. We wrote these examples ourselves, in the style of a real mark scheme.</p>
+      <div class="marked-cta">
+        <a class="btn btn-cta" href="/book">Book a free intro</a>
+        <p class="muted">Got a paper that went wrong? Bring it to the call.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- What we teach -->
   <section class="section section-tint" id="subjects" aria-labelledby="subjects-title">
     <div class="wrap">

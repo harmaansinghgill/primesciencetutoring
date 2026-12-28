@@ -137,16 +137,6 @@ mark {
 .brand-name { font-family: var(--font-display); font-size: 1.125rem; font-weight: var(--h-weight); font-stretch: var(--h-stretch); letter-spacing: -0.015em; line-height: 1.1; white-space: nowrap; }
 .brand-name span { display: inline; }
 
-/* Hopping between Prime Maths and Prime Science: a small switch under the name, beside the logo */
-.brand-block { position: relative; flex: none; margin-right: auto; }
-.brand-block .brand { margin-right: 0; }
-.brand-block .brand-name { padding-bottom: 1.7rem; }
-.sister { position: absolute; left: 3.15rem; bottom: 0; display: flex; font-size: 0.8125rem; line-height: 1; }
-.sister a { display: inline-flex; align-items: center; min-height: 1.5rem; padding: 0 0.55rem; color: var(--ink-2); text-decoration: none; font-weight: 500; }
-.sister a:first-child { padding-left: 0; }
-.sister a + a::before { content: ""; width: 1px; height: 0.8rem; margin: 0 0.55rem 0 -0.55rem; background: var(--line); }
-.sister a:hover { color: var(--ink); }
-.sister a[aria-current] { color: var(--brand); }
 
 /* Section tabs. On laptops they sit in one line between the logo and the buttons;
    on smaller screens they get their own centred row underneath. */
@@ -168,13 +158,11 @@ mark {
 @media (min-width: 1024px) {
   .header-inner { flex-wrap: nowrap; }
   .tabs-row { flex: 1 1 auto; }
-  .brand, .brand-block { margin-right: 0; }
+  .brand { margin-right: 0; }
 }
 @media (min-width: 1024px) and (max-width: 1239px) {
   .site-header .brand-name { display: none; }
   .site-header .long-label { display: none; }
-  .brand-block { display: flex; align-items: center; gap: 0.6rem; }
-  .sister { position: static; }
 }
 @media (max-width: 1023px) {
   .tabs-row { order: 3; flex-basis: 100%; }
@@ -829,9 +817,6 @@ html:has(.print-doc), .print-doc { background: #FFFFFF; }
   .brand-name { font-size: 0.95rem; white-space: normal; line-height: 1.05; }
   .brand-name span { display: block; }
   .brand { gap: 0.5rem; }
-  .brand-block .brand-name { padding-bottom: 1.75rem; }
-  .sister { left: 2.7rem; }
-  .sister a { min-height: 1.75rem; }
   .btn-small { padding: 0 0.85rem; font-size: 0.875rem; }
   .header-actions { gap: 0.4rem; }
   .account-name { display: none; }
@@ -870,7 +855,6 @@ html:has(.print-doc), .print-doc { background: #FFFFFF; }
 }
 @media (max-width: 345px) {
   .site-header .brand-name { display: none; }
-  .sister { display: none; }
 }
 
 /* Privacy page */
